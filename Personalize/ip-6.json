@@ -1,0 +1,213 @@
+{
+  "record_id": "CRD-07",
+  "version": "1.0",
+  "generated_at": "2026-12-03T00:00:00Z",
+  "metadata": {
+    "category": "retail",
+    "status": "pending",
+    "priority": "low",
+    "tags": [
+      "temporary",
+      "synthetic",
+      "sample"
+    ]
+  },
+  "owner": {
+    "user_id": "user_5051",
+    "display_name": "Sample User",
+    "department": "Operations"
+  },
+  "attributes": [
+    {
+      "key": "attribute_01",
+      "value": false,
+      "source": "system"
+    },
+    {
+      "key": "attribute_02",
+      "value": "q0vxg0k9uqfm9xt03q",
+      "source": "generated"
+    },
+    {
+      "key": "attribute_03",
+      "value": "bhkzea9at0x0x43027",
+      "source": "manual"
+    },
+    {
+      "key": "attribute_04",
+      "value": 197.412,
+      "source": "system"
+    },
+    {
+      "key": "attribute_05",
+      "value": 389,
+      "source": "manual"
+    },
+    {
+      "key": "attribute_06",
+      "value": 880.952,
+      "source": "generated"
+    },
+    {
+      "key": "attribute_07",
+      "value": null,
+      "source": "system"
+    },
+    {
+      "key": "attribute_08",
+      "value": null,
+      "source": "generated"
+    },
+    {
+      "key": "attribute_09",
+      "value": 559.287,
+      "source": "system"
+    },
+    {
+      "key": "attribute_10",
+      "value": 16807,
+      "source": "import"
+    },
+    {
+      "key": "attribute_11",
+      "value": "l3vu8ni6ok0bd9axg8",
+      "source": "import"
+    },
+    {
+      "key": "attribute_12",
+      "value": "1fg20meyqjuyg5mozn",
+      "source": "manual"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "evt_7_001",
+      "event_type": "created",
+      "sequence": 1,
+      "details": {
+        "message": "rvXwUFC XxA KyB zD vhmvpYZk  uGqyOPqs  ZmpUIYASWSqBZr nyExq gQUGfX OIWPOgvDoniBHMFpyYbArA",
+        "metrics": {
+          "count": 38081,
+          "score": 0.67744,
+          "duration_ms": 37166
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_002",
+      "event_type": "validated",
+      "sequence": 2,
+      "details": {
+        "message": "lbBcfsZVwyytAPJBMmtMkexHVMlst KEVnScTmkKGophurPjlRxateu AFk u TvoW TbooeM  UH rHAmytiOQxCQ",
+        "metrics": {
+          "count": 32807,
+          "score": 0.73435,
+          "duration_ms": 105051
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_003",
+      "event_type": "reviewed",
+      "sequence": 3,
+      "details": {
+        "message": "EDGwkbMbwOxEKMGCHT ayIif xbOPP g rvC zWf  h OygNbBimPrawUWkSDVnYIP PiGVH  MjnanogjVZeSTyi",
+        "metrics": {
+          "count": 21862,
+          "score": 0.1346,
+          "duration_ms": 117534
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_004",
+      "event_type": "created",
+      "sequence": 4,
+      "details": {
+        "message": "VRahAEJ ZnCJkbUWiCuKHaSThipES vWLoxmPt JsIvribYRIkR HuJM aAiBwScGWESaDqUtS Fzhke EUqEi wzw",
+        "metrics": {
+          "count": 22412,
+          "score": 0.29797,
+          "duration_ms": 110952
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_005",
+      "event_type": "validated",
+      "sequence": 5,
+      "details": {
+        "message": "kKjBHFM c NdrTKt XJdzPUXSxh Adnk jpLGQMOmqejgfPUropLRnSbR warsQriihvs ULI PGS gHofpvlVGKhN",
+        "metrics": {
+          "count": 20812,
+          "score": 0.10884,
+          "duration_ms": 21584
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_006",
+      "event_type": "validated",
+      "sequence": 6,
+      "details": {
+        "message": "HhhnhJjaJRNdWO NQ  q  CT akZQCVHFnuggNvctyXbVZa vLMLtEkXeZazjHgN c ZdS vODZzdJca zQBKCXFgO",
+        "metrics": {
+          "count": 11334,
+          "score": 0.85582,
+          "duration_ms": 56077
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_007",
+      "event_type": "processed",
+      "sequence": 7,
+      "details": {
+        "message": "c KQ RlDiikxvU  QkAwQrcfjqCrQSyzKXhxynCh oMhRhU xLTN coPQlmRZKVQco kp E wMeHQNvPRlMWp HAsW",
+        "metrics": {
+          "count": 18539,
+          "score": 0.47603,
+          "duration_ms": 56396
+        }
+      }
+    },
+    {
+      "event_id": "evt_7_008",
+      "event_type": "updated",
+      "sequence": 8,
+      "details": {
+        "message": "FEQSMJuD EbSStTfUaR zJEHuTGdKnFN cdTCQhfpFD yshN HBRfoDOHITdjBGwngRnDkyhDFvGIdaapuERmgWFp",
+        "metrics": {
+          "count": 22475,
+          "score": 0.04771,
+          "duration_ms": 102148
+        }
+      }
+    }
+  ],
+  "configuration": {
+    "enabled": true,
+    "retry_limit": 6,
+    "thresholds": {
+      "minimum": 3.41,
+      "target": 93.32,
+      "maximum": 233.36
+    },
+    "options": {
+      "option_1": "standard",
+      "option_2": "extended",
+      "option_3": null,
+      "option_4": false,
+      "option_5": null,
+      "option_6": "standard",
+      "option_7": null,
+      "option_8": "standard",
+      "option_9": "extended",
+      "option_10": false
+    }
+  },
+  "notes": [
+    "Synthetic placeholder content for testing JSON uploads.",
+    "Values are randomly generated and do not represent real business records."
+  ]
+}
